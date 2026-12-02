@@ -14,6 +14,6 @@ Files cannot be linked because they were purchased from his coffee, https://www.
 
 files that are given are my own after inspiration from the gasb 2
 
-If you want to modify it on your own, https://www.onshape.com/en/
+If you want to modify it on your own, [https://www.onshape.com/en/](https://cad.onshape.com/documents/a2d6d3f6a92cdf18aa6e6608/w/597308d3fa83bd1a613e4e01/e/3eb3acb89e14f3b0b7f2d494?renderMode=0&uiState=6b1074dc964fffd7724fcf36)
 
 What the final product might look like<img width="4032" height="3024" alt="IMG_1137" src="https://github.com/user-attachments/assets/932a6500-818c-4984-9deb-ff05b57edc3f" />
