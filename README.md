@@ -13,3 +13,7 @@ i found parts and such as well as going to design how to get them in once compon
 Files cannot be linked because they were purchased from his coffee, https://www.buymeacoffee.com/Carletto73,  i need time to make wiring and stuff, gemini made a wiring diagram but i have no clue if its right so i’m gonna go check it and design off it
 
 files that are given are my own after inspiration from the gasb 2
+
+If you want to modify it on your own, https://www.onshape.com/en/
+
+What the final product might look like<img width="4032" height="3024" alt="IMG_1137" src="https://github.com/user-attachments/assets/932a6500-818c-4984-9deb-ff05b57edc3f" />
